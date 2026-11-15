@@ -62,8 +62,9 @@ export function MobileNav({ items }: { items: NavItem[] }) {
           </nav>
 
           <div className="flex flex-col gap-4 border-t px-gutter py-6">
+            {/* Neutral label: signed-out visitors are sent on to sign-in by src/proxy.ts. */}
             <Link href="/account" className="link-quiet label-caps" onClick={close}>
-              Sign in
+              Account
             </Link>
             <Link href="/client-services" className="link-quiet label-caps" onClick={close}>
               Client services
